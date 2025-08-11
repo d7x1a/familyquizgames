@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تسجيل الدخول - QuizMaster</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      /* أنماط إضافية لصفحة تسجيل الدخول */
+      .login-container {
+        max-width: 400px;
+        margin: 5rem auto;
+        background: #fff;
+        border-radius: 12px;
+        padding: 2rem;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        text-align: center;
+      }
+      .login-container h2 {
+        font-size: 1.8rem;
+        color: #004e8a;
+        margin-bottom: 0.5rem;
+      }
+      .login-container p {
+        color: #666;
+        margin-bottom: 1.5rem;
+      }
+      .login-options {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+      }
+      .login-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid #cbd5e0;
+        border-radius: 8px;
+        padding: 0.6rem 1rem;
+        font-size: 0.95rem;
+        cursor: pointer;
+        transition: background-color 0.2s ease;
+        background-color: #f7f9fc;
+      }
+      .login-btn span {
+        margin-left: 0.5rem;
+      }
+      .login-btn:hover {
+        background-color: #eaf3ff;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="nav-brand">
+        <span class="logo-icon">🏆</span>
+        <span class="logo-text">QuizMaster</span>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html#features">المميزات</a>
+        <a href="index.html#categories">الفئات</a>
+        <a href="index.html">الرئيسية</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="login.html" class="btn btn-primary">تسجيل الدخول</a>
+        <button class="btn lang-switch">EN</button>
+      </div>
+    </header>
+
+    <div class="login-container">
+      <h2>تسجيل الدخول</h2>
+      <p>اختر طريقة الدخول المفضلة لديك</p>
+      <div class="login-options">
+        <button class="login-btn">
+          <span></span> تسجيل الدخول عبر آبل
+        </button>
+        <button class="login-btn">
+          <span>G</span> تسجيل الدخول عبر قوقل
+        </button>
+        <button class="login-btn">
+          <span>f</span> تسجيل الدخول عبر فيسبوك
+        </button>
+        <button class="login-btn">
+          <span>📞</span> تسجيل الدخول عبر رقم الهاتف
+        </button>
+        <button class="login-btn">
+          <span>✉️</span> تسجيل الدخول عبر البريد الإلكتروني
+        </button>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <p>© 2025 QuizMaster. جميع الحقوق محفوظة.</p>
+    </footer>
+  </body>
+</html>

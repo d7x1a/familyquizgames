@@ -1,0 +1,231 @@
+/*
+ * الأنماط الرئيسية للواجهة.
+ * تم تصميم الألوان والتخطيطات لتوفير تجربة عصرية بلون أزرق هادئ.
+ */
+
+/* إعادة ضبط بسيطة */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  line-height: 1.6;
+  background-color: #f7f9fc;
+  color: #333;
+  direction: rtl;
+}
+
+/* شريط التنقل */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e9f0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-brand {
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  font-size: 1.25rem;
+  color: #0077cc;
+}
+
+.logo-icon {
+  margin-left: 0.5rem;
+}
+
+.nav-links a {
+  margin: 0 0.75rem;
+  text-decoration: none;
+  color: #374151;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #0077cc;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+}
+
+.btn {
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-primary {
+  background-color: #0077cc;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background-color: #005fa3;
+}
+
+.btn-secondary {
+  background-color: #ffffff;
+  color: #0077cc;
+  border: 1px solid #0077cc;
+}
+
+.btn-secondary:hover {
+  background-color: #f0f8ff;
+}
+
+.lang-switch {
+  margin-right: 0.5rem;
+  background-color: transparent;
+  color: #0077cc;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid #0077cc;
+  border-radius: 6px;
+}
+
+/* قسم البطل */
+.hero {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: linear-gradient(180deg, #eaf3ff 0%, #ffffff 100%);
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  color: #004e8a;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 600px;
+  margin: 0 auto 2rem;
+}
+
+.hero-actions .btn {
+  margin: 0.5rem;
+  min-width: 150px;
+}
+
+/* أقسام العناوين العامة */
+h2 {
+  font-size: 2rem;
+  color: #004e8a;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.section-desc {
+  text-align: center;
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+/* شبكة الفئات */
+.categories-section {
+  padding: 3rem 2rem;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.5rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.category-card {
+  background-color: #f2f2f2;
+  border-radius: 12px;
+  color: #fff;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+}
+
+.category-card .card-icon {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.category-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.2rem;
+}
+
+.category-card small {
+  font-size: 0.8rem;
+}
+
+/* قسم المميزات */
+.features-section {
+  padding: 3rem 2rem;
+  background-color: #f7f9fc;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.feature-card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.feature-icon {
+  font-size: 2rem;
+  color: #0077cc;
+  margin-bottom: 0.5rem;
+}
+
+.feature-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: #004e8a;
+}
+
+.feature-card p {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+/* تذييل الموقع */
+.site-footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #004e8a;
+  color: #fff;
+  font-size: 0.9rem;
+}
