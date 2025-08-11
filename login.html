@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>تسجيل الدخول - QuizMaster</title>
+    <title>تسجيل الدخول – لعبة التحدي</title>
     <link rel="stylesheet" href="styles.css" />
     <style>
       /* أنماط إضافية لصفحة تسجيل الدخول */
@@ -48,13 +48,18 @@
       .login-btn:hover {
         background-color: #eaf3ff;
       }
+      /* حجم الأيقونات في أزرار تسجيل الدخول */
+      .login-icon {
+        font-size: 1.3rem;
+        line-height: 1;
+      }
     </style>
   </head>
   <body>
     <header class="navbar">
       <div class="nav-brand">
         <span class="logo-icon">🏆</span>
-        <span class="logo-text">QuizMaster</span>
+        <span class="logo-text">لعبة التحدي</span>
       </div>
       <nav class="nav-links">
         <a href="index.html#features">المميزات</a>
@@ -63,7 +68,6 @@
       </nav>
       <div class="nav-actions">
         <a href="login.html" class="btn btn-primary">تسجيل الدخول</a>
-        <button class="btn lang-switch">EN</button>
       </div>
     </header>
 
@@ -72,25 +76,30 @@
       <p>اختر طريقة الدخول المفضلة لديك</p>
       <div class="login-options">
         <button class="login-btn">
-          <span></span> تسجيل الدخول عبر آبل
+          <span class="login-icon"></span>
+          <span>تسجيل الدخول عبر آبل</span>
         </button>
         <button class="login-btn">
-          <span>G</span> تسجيل الدخول عبر قوقل
+          <span class="login-icon">G</span>
+          <span>تسجيل الدخول عبر قوقل</span>
         </button>
         <button class="login-btn">
-          <span>f</span> تسجيل الدخول عبر فيسبوك
+          <span class="login-icon">f</span>
+          <span>تسجيل الدخول عبر فيسبوك</span>
         </button>
         <button class="login-btn">
-          <span>📞</span> تسجيل الدخول عبر رقم الهاتف
+          <span class="login-icon">📞</span>
+          <span>تسجيل الدخول عبر رقم الهاتف</span>
         </button>
         <button class="login-btn">
-          <span>✉️</span> تسجيل الدخول عبر البريد الإلكتروني
+          <span class="login-icon">✉️</span>
+          <span>تسجيل الدخول عبر البريد الإلكتروني</span>
         </button>
       </div>
     </div>
 
     <footer class="site-footer">
-      <p>© 2025 QuizMaster. جميع الحقوق محفوظة.</p>
+      <p>© 2025 لعبة التحدي. جميع الحقوق محفوظة.</p>
     </footer>
   </body>
 </html>
